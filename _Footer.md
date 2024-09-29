@@ -1,5 +1,5 @@
-**Creado por el grupo Los Terreneitor.**
-#
+## Creado por el grupo Los Terreneitor.
+### Integrantes:
 
 ● **Batallón Costa, Juan Pablo**
 
